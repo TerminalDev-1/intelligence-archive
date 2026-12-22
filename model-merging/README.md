@@ -13,7 +13,7 @@ Everything in this topic is a choice of how to pick the coefficients `lambda_i` 
 ## Method map
 
 | Family | Core idea | Representative source | Qualification |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | Model soups | Average fine-tunes of one base; greedy soup adds a model only if validation improves | Wortsman et al., arXiv:2203.05482 | Originally hyperparameter-sweep siblings, not independently developed community models |
 | Task arithmetic | Add scaled task vectors to compose capabilities; negate to remove one | Ilharco et al., arXiv:2212.04089 | A single global scale per vector; no interference handling |
 | TIES-Merging | Trim small delta entries, elect a sign per parameter, average only sign-agreeing entries | Yadav et al., arXiv:2306.01708 | Trimming density and sign election are extra hyperparameters |
